@@ -48,7 +48,7 @@ with st.sidebar:
     default_key = st.secrets.get("GEMINI_API_KEY", "") if hasattr(st, "secrets") else ""
     api_key = st.text_input("Gemini API key", value=default_key, type="password",
                             help="Free key: aistudio.google.com/apikey")
-    model = st.text_input("Model", value="gemini-2.5-flash",
+    model = st.text_input("Model", value="gemini-3.5-flash-lite",
                           help="Agar model purana ho gaya ho to AI Studio se naya naam daalo.")
     st.caption("Prototype only. Final decision hamesha pharmacist/doctor ka.")
 
